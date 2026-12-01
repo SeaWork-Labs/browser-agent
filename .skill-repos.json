@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "基于 Playwright 的 Agent 式浏览器自动化控制技能。让 AI 像人一样自主操作网页，自动完成登录、搜索、表单填写与提交、数据抓取、批量点击等多步骤页面任务。支持 Chromium、Chrome、Edge、Firefox、WebKit(Safari) 等主流浏览器，内置\"观察→决策→执行→验证\"闭环，并支持登录态复用（storage_state 免登录）与 Cookie 注入。"
+}
